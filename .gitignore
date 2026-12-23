@@ -1,0 +1,47 @@
+# Локальное состояние и кеш Terraform. .terraform.lock.hcl остаётся в Git.
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+*.tfvars
+*.tfvars.json
+*.tfplan
+tfplan
+tfplan.*
+*.plan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+# Данные аутентификации и локальная конфигурация
+.env
+.env.*
+.ssh/
+*.pem
+*.p12
+*.key
+*.pub
+*-docker-engine
+id_rsa*
+id_ed25519*
+*token*
+*secret*
+*credentials*
+*key.json
+*key*.json
+.yc/
+.yandex-cloud/
+# Локальные файлы
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+*.mov
+*.mp4
+*.zip
+.idea/
+.vscode/
